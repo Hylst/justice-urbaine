@@ -212,10 +212,10 @@ function App() {
               <div className="ju-score">SCORE <span ref={scoreEl}>0</span></div>
               <div ref={weaponsEl} className="ju-weapons"></div>
               <div className="ju-btns">
-                <button className="ju-btn" onClick={toggleMusic} title="Musique">{musicOn ? '♪' : '🔇'}</button>
-                <button className="ju-btn" onClick={toggleSfx} title="Effets sonores">{sfxOn ? '🔊' : '🔈'}</button>
-                <button className="ju-btn" onClick={() => gameRef.current?.togglePause()} title="Pause">⏸</button>
-                <button className="ju-btn" onClick={toggleFullscreen} title="Plein écran">{isFs ? '🗗' : '⛶'}</button>
+                <button type="button" className="ju-btn" aria-label={musicOn ? "Couper la musique" : "Activer la musique"} aria-pressed={musicOn} onClick={toggleMusic} title="Musique">{musicOn ? '♪' : '🔇'}</button>
+                <button type="button" className="ju-btn" aria-label={sfxOn ? "Couper les effets sonores" : "Activer les effets sonores"} aria-pressed={sfxOn} onClick={toggleSfx} title="Effets sonores">{sfxOn ? '🔊' : '🔈'}</button>
+                <button type="button" className="ju-btn" aria-label="Mettre en pause" onClick={() => gameRef.current?.togglePause()} title="Pause">⏸</button>
+                <button type="button" className="ju-btn" aria-label={isFs ? "Quitter le plein écran" : "Passer en plein écran"} onClick={toggleFullscreen} title="Plein écran">{isFs ? '🗗' : '⛶'}</button>
               </div>
             </div>
           </div>
