@@ -1305,7 +1305,7 @@ export class Game {
     const bob = Math.sin(t * 1.6) * 6;
     this.neonText('JUSTICE', CANVAS_WIDTH / 2, 150 + bob, 78, '#2fe7ff');
     this.neonText('URBAINE', CANVAS_WIDTH / 2, 226 + bob, 78, '#ff3b8a');
-    this.neonText('Beat \'em up néon 2.5D · 5 niveaux · arsenal complet', CANVAS_WIDTH / 2, 280, 18, '#ffd23b');
+    this.neonText('Beat \'em up urbain 2.5D · 5 niveaux · arsenal complet', CANVAS_WIDTH / 2, 280, 18, '#ffd23b');
     if (Math.sin(t * 4) > -0.4) {
       this.neonText('▸ ESPACE / CLIC pour jouer ◂', CANVAS_WIDTH / 2, 350, 26, '#ffffff');
     }

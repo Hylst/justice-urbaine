@@ -2,7 +2,7 @@
 
 **Beat'em up 2.5D en scrolling horizontal, huit niveaux et un boss final.**
 
-Justice Urbaine se joue au clavier, à la souris ou au doigt. Le joueur traverse huit quartiers, affronte sept types d'ennemis, ramasse des armes limitées et enchaîne les combos. Les graphismes sont vectoriels, l'ambiance est néon et la musique est synthétisée dans le navigateur.
+Justice Urbaine se joue au clavier, à la souris ou au doigt. Le joueur traverse huit quartiers, affronte sept types d'ennemis, ramasse des armes limitées et enchaîne les combos. Les graphismes sont vectoriels, l'ambiance est électrique et la musique est synthétisée dans le navigateur.
 
 Joue ici : [games.hylst.fr/justice-urbaine/](https://games.hylst.fr/justice-urbaine/)
 
