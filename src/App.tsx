@@ -269,7 +269,7 @@ function App() {
           )}
       </div>
 
-      <p className="ju-credit">Justice Urbaine, par Hylst / Geoffroy, avec l'aide d'une IA</p>
+      <p className="ju-credit">Justice Urbaine, par Hylst / Geoffroy, avec l'aide d'une IA · Graphismes générés par IA</p>
     </div>
   );
 }
