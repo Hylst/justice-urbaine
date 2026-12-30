@@ -161,7 +161,8 @@ function App() {
   const slide = onboardingSlides[onboardingStep];
 
   return (
-    <div className="ju-wrapper">
+    <div className="ju-wrapper" role="main">
+      {!showOnboarding && <h1 className="ju-sr-only">Justice Urbaine</h1>}
       <div ref={containerRef} className="ju-container">
         <div ref={stageRef} className="ju-stage">
           <canvas ref={canvasRef} width={1024} height={576} className="ju-canvas" />
