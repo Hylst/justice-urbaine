@@ -242,17 +242,17 @@ function App() {
               <div className="ju-joyknob" />
             </div>
             <div className="ju-btns-touch">
-              <button className="ju-touch-btn ju-touch-heavy"
+              <button className="ju-touch-btn ju-touch-heavy" aria-label="Attaque lourde"
                 onPointerDown={(e) => { e.preventDefault(); gameRef.current?.triggerHeavyAttack(); }}>
-                💥
+                <span aria-hidden="true">💥</span>
               </button>
-              <button className="ju-touch-btn ju-touch-shoot"
+              <button className="ju-touch-btn ju-touch-shoot" aria-label="Mode tir"
                 onPointerDown={(e) => { e.preventDefault(); gameRef.current?.setTouchShoot(); }}>
-                🔫
+                <span aria-hidden="true">🔫</span>
               </button>
-              <button className="ju-touch-btn ju-touch-dash"
+              <button className="ju-touch-btn ju-touch-dash" aria-label="Esquive"
                 onPointerDown={(e) => { e.preventDefault(); gameRef.current?.setTouchDash(); }}>
-                💨
+                <span aria-hidden="true">💨</span>
               </button>
               <button
                 className="ju-attack"
@@ -260,9 +260,9 @@ function App() {
                 onPointerUp={() => gameRef.current?.setTouchAttack(false)}
                 onPointerLeave={() => gameRef.current?.setTouchAttack(false)}
               >POING</button>
-              <button className="ju-touch-btn ju-touch-switch"
+              <button className="ju-touch-btn ju-touch-switch" aria-label="Changer d'arme"
                 onPointerDown={(e) => { e.preventDefault(); gameRef.current?.setTouchSwitch(); }}>
-                🔄
+                <span aria-hidden="true">🔄</span>
               </button>
             </div>
           </div>
